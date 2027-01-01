@@ -26,7 +26,7 @@ SSH + rsync deployment
     ↓
 OCI Server (Nginx)
     ↓
-https://blog.fcoinfup.com
+https://blog.agentthread.dev
 ```
 
 ## Tech Stack
@@ -51,7 +51,7 @@ server:
   deploy_path: /var/www/blog
 
 blog:
-  url: https://blog.fcoinfup.com
+  url: https://blog.agentthread.dev
   title: "Yarang's Tech Lair"
   author: yarang
 ```

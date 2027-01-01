@@ -43,7 +43,7 @@ GitHub (yarang/blogs)
         ↓ GitHub Actions 트리거
 Hugo Build + Deploy
         ↓
-Blog (blog.fcoinfup.com)
+Blog (blog.agentthread.dev)
 ```
 
 ### 2.2 식별된 문제점

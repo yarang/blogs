@@ -26,7 +26,7 @@ SSH + rsync 배포
     ↓
 OCI 서버 (Nginx)
     ↓
-https://blog.fcoinfup.com
+https://blog.agentthread.dev
 ```
 
 ## 기술 스택
@@ -51,7 +51,7 @@ server:
   deploy_path: /var/www/blog
 
 blog:
-  url: https://blog.fcoinfup.com
+  url: https://blog.agentthread.dev
   title: "Yarang's Tech Lair"
   author: yarang
 ```
